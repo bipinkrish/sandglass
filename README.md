@@ -3,7 +3,7 @@
 <h1 align="center">sandglass</h1>
 
 <p align="center">An archiver that can work <b>in place</b>.<br>
-Packing a 5 GB folder, or unpacking it again, needs 5 GB plus one block of disk, not twice that.</p>
+Packing a X GB folder, or unpacking it again, needs X GB plus one block of disk, not twice that.</p>
 
 <!-- Videos: make them with `node assets/video/render.mjs 1` and `2`, then drag
      assets/video/what-it-does.mp4 and how-it-works.mp4 into GitHub's editor
@@ -13,11 +13,12 @@ Packing a 5 GB folder, or unpacking it again, needs 5 GB plus one block of disk,
 
 **What it does** (1 min)
 
-<!-- what-it-does.mp4 link here -->
+https://github.com/user-attachments/assets/51bc3e65-f18d-44e9-aa49-879317fac69c
 
 **How it works**, for developers (1½ min)
 
-<!-- how-it-works.mp4 link here -->
+https://github.com/user-attachments/assets/776dbd5f-9917-4a80-88af-ce6a014d8c23
+
 
 ## Use
 
