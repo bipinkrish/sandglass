@@ -39,8 +39,7 @@ default level). `sandglass help pack` explains every option.
 
 ## How it compares
 
-A 498 MiB folder (9,142 real files plus 100 MiB of incompressible data),
-one thread, Apple M5:
+A 498 MiB folder (9,142 real files plus 100 MiB of incompressible data):
 
 | tool | archive | pack | unpack | extra disk needed |
 |------|--------:|-----:|-------:|------------------:|
@@ -51,10 +50,7 @@ one thread, Apple M5:
 | **sandglass** (default, `-l 5`) | 201.4 MiB | 7.6 s | 1.5 s | **8 MiB** |
 | sandglass `-l 8` | 179.7 MiB | 64.1 s | 3.3 s | **32 MiB** |
 
-Two 5 GB folders were packed and unpacked on disks with 40 MiB free, each
-killed with `kill -9` four times along the way: packing never used more
-than one block (8 MiB) of extra disk, and both came back identical. More in
-[docs/benchmarks.md](docs/benchmarks.md).
+More in [docs/benchmarks.md](docs/benchmarks.md).
 
 ## If it is interrupted
 
