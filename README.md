@@ -92,3 +92,8 @@ the original), and `.sand` files get their icon. On Linux and Windows,
 - [Building and testing](docs/building.md): each platform, Windows, the Mac app, file icons, tests,
   releases
 - [Changes](CHANGELOG.md)
+
+## License
+
+[MIT](LICENSE). The binaries also contain zstd (BSD), xz/liblzma (0BSD),
+zlib (zlib license) and bzip2 (bzip2 license), all permissive.
