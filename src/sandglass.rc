@@ -1,0 +1,5 @@
+/* Icons built into sandglass.exe (Makefile: windres).  1 is the program's own
+ * icon, the first one Explorer shows; 2 is the .sand file icon that
+ * 'sandglass register' points the registry at, as "sandglass.exe,-2". */
+1 ICON "assets/icons/sandglass.ico"
+2 ICON "assets/icons/sand-file.ico"

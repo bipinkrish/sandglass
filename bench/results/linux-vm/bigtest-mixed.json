@@ -1,0 +1,18 @@
+{
+ "name": "mixed",
+ "level": 5,
+ "items": 78974,
+ "bytes": 5372824458,
+ "free_before_MiB": 39.99609375,
+ "pack_kills": 3,
+ "pack_seconds": 903.2760493755341,
+ "pack_peak_over_original_MiB": 8.01171875,
+ "pack_min_free_MiB": 31.984375,
+ "archive_bytes": 2365924417,
+ "unpack_kills": 1,
+ "unpack_seconds": 64.1981782913208,
+ "unpack_peak_over_original_MiB": 12.14453125,
+ "unpack_min_free_MiB": 27.8515625,
+ "used_after_minus_before_MiB": 4.1328125,
+ "differences": 0
+}

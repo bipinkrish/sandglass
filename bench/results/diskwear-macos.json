@@ -1,0 +1,264 @@
+{
+ "original": 522368978,
+ "results": [
+  {
+   "tool": "zip -6",
+   "median": {
+    "pack_bytes": 241870848.0,
+    "pack_ops": 1156.0,
+    "unpack_bytes": 552022016.0,
+    "unpack_ops": 10588.0,
+    "idle_bytes_per_s": 375758.82128291216,
+    "seconds": 21.49775791168213
+   },
+   "runs": [
+    {
+     "pack_bytes": 240521216.0,
+     "pack_ops": 1156.0,
+     "unpack_bytes": 551419904.0,
+     "unpack_ops": 10588.0,
+     "idle_bytes_per_s": 375758.82128291216,
+     "seconds": 21.49600100517273
+    },
+    {
+     "pack_bytes": 241870848.0,
+     "pack_ops": 1113.5,
+     "unpack_bytes": 554047488.0,
+     "unpack_ops": 10982.5,
+     "idle_bytes_per_s": 508528.56585845654,
+     "seconds": 21.49775791168213
+    },
+    {
+     "pack_bytes": 243171328.0,
+     "pack_ops": 1271.5,
+     "unpack_bytes": 552022016.0,
+     "unpack_ops": 10467.5,
+     "idle_bytes_per_s": 333713.8672132576,
+     "seconds": 21.52857494354248
+    }
+   ]
+  },
+  {
+   "tool": "tar + zstd -3",
+   "median": {
+    "pack_bytes": 268500992.0,
+    "pack_ops": 10639.0,
+    "unpack_bytes": 596430848.0,
+    "unpack_ops": 23580.0,
+    "idle_bytes_per_s": 271404.76260649227,
+    "seconds": 14.805104970932007
+   },
+   "runs": [
+    {
+     "pack_bytes": 272689152.0,
+     "pack_ops": 10958.5,
+     "unpack_bytes": 596502528.0,
+     "unpack_ops": 23716.5,
+     "idle_bytes_per_s": 271404.76260649227,
+     "seconds": 14.805104970932007
+    },
+    {
+     "pack_bytes": 268500992.0,
+     "pack_ops": 10639.0,
+     "unpack_bytes": 596430848.0,
+     "unpack_ops": 23580.0,
+     "idle_bytes_per_s": 167741.4028056762,
+     "seconds": 14.944145917892456
+    },
+    {
+     "pack_bytes": 268396544.0,
+     "pack_ops": 10454.5,
+     "unpack_bytes": 595122176.0,
+     "unpack_ops": 23230.5,
+     "idle_bytes_per_s": 357698.40690095996,
+     "seconds": 14.691617012023926
+    }
+   ]
+  },
+  {
+   "tool": "7z -mx5",
+   "median": {
+    "pack_bytes": 199172200.07734376,
+    "pack_ops": 1309.8277287165324,
+    "unpack_bytes": 550153917.8917968,
+    "unpack_ops": 10458.146072864532,
+    "idle_bytes_per_s": 319897.6,
+    "seconds": 31.488160848617554
+   },
+   "runs": [
+    {
+     "pack_bytes": 196602130.9758138,
+     "pack_ops": 1063.6798360268276,
+     "unpack_bytes": 550521106.9758137,
+     "unpack_ops": 10552.679836026828,
+     "idle_bytes_per_s": 288631.4666666667,
+     "seconds": 31.488160848617554
+    },
+    {
+     "pack_bytes": 199172200.07734376,
+     "pack_ops": 1309.8277287165324,
+     "unpack_bytes": 549638248.0773437,
+     "unpack_ops": 10091.827728716533,
+     "idle_bytes_per_s": 351027.2,
+     "seconds": 32.15810012817383
+    },
+    {
+     "pack_bytes": 200175293.8917969,
+     "pack_ops": 1397.1460728645325,
+     "unpack_bytes": 550153917.8917968,
+     "unpack_ops": 10458.146072864532,
+     "idle_bytes_per_s": 319897.6,
+     "seconds": 30.808671951293945
+    }
+   ]
+  },
+  {
+   "tool": "sandglass -l 1",
+   "median": {
+    "pack_bytes": 351379456.0,
+    "pack_ops": 20253.5,
+    "unpack_bytes": 659845120.0,
+    "unpack_ops": 30066.5,
+    "idle_bytes_per_s": 386931.4538627597,
+    "seconds": 16.873851776123047
+   },
+   "runs": [
+    {
+     "pack_bytes": 369795072.0,
+     "pack_ops": 20599.5,
+     "unpack_bytes": 659845120.0,
+     "unpack_ops": 30106.5,
+     "idle_bytes_per_s": 386931.4538627597,
+     "seconds": 16.873851776123047
+    },
+    {
+     "pack_bytes": 351379456.0,
+     "pack_ops": 20253.5,
+     "unpack_bytes": 660365312.0,
+     "unpack_ops": 30066.5,
+     "idle_bytes_per_s": 143101.75725626998,
+     "seconds": 17.28828525543213
+    },
+    {
+     "pack_bytes": 346230784.0,
+     "pack_ops": 19976.0,
+     "unpack_bytes": 658329600.0,
+     "unpack_ops": 29650.0,
+     "idle_bytes_per_s": 670652.3539700693,
+     "seconds": 16.795587062835693
+    }
+   ]
+  },
+  {
+   "tool": "sandglass -l 5",
+   "median": {
+    "pack_bytes": 235245568.0,
+    "pack_ops": 4416.0,
+    "unpack_bytes": 567832576.0,
+    "unpack_ops": 13732.0,
+    "idle_bytes_per_s": 324428.9270333113,
+    "seconds": 17.334483861923218
+   },
+   "runs": [
+    {
+     "pack_bytes": 237283328.0,
+     "pack_ops": 4416.0,
+     "unpack_bytes": 570095616.0,
+     "unpack_ops": 13778.0,
+     "idle_bytes_per_s": 70572.54661125287,
+     "seconds": 18.050305128097534
+    },
+    {
+     "pack_bytes": 231356416.0,
+     "pack_ops": 4112.5,
+     "unpack_bytes": 567805952.0,
+     "unpack_ops": 13675.5,
+     "idle_bytes_per_s": 324428.9270333113,
+     "seconds": 17.334483861923218
+    },
+    {
+     "pack_bytes": 235245568.0,
+     "pack_ops": 4597.0,
+     "unpack_bytes": 567832576.0,
+     "unpack_ops": 13732.0,
+     "idle_bytes_per_s": 448844.23144139757,
+     "seconds": 17.247498035430908
+    }
+   ]
+  },
+  {
+   "tool": "sandglass -l 5 --no-sync",
+   "median": {
+    "pack_bytes": 212545536.0,
+    "pack_ops": 396.0,
+    "unpack_bytes": 552769536.0,
+    "unpack_ops": 10566.5,
+    "idle_bytes_per_s": 316016.1982918761,
+    "seconds": 16.271301984786987
+   },
+   "runs": [
+    {
+     "pack_bytes": 215840768.0,
+     "pack_ops": 766.5,
+     "unpack_bytes": 552769536.0,
+     "unpack_ops": 10566.5,
+     "idle_bytes_per_s": 159613.0639889324,
+     "seconds": 16.244083881378174
+    },
+    {
+     "pack_bytes": 212545536.0,
+     "pack_ops": 396.0,
+     "unpack_bytes": 554102784.0,
+     "unpack_ops": 10658.0,
+     "idle_bytes_per_s": 316016.1982918761,
+     "seconds": 16.305392026901245
+    },
+    {
+     "pack_bytes": 209844224.0,
+     "pack_ops": 252.0,
+     "unpack_bytes": 552298496.0,
+     "unpack_ops": 10520.0,
+     "idle_bytes_per_s": 869732.4905672116,
+     "seconds": 16.271301984786987
+    }
+   ]
+  },
+  {
+   "tool": "sandglass -l 8",
+   "median": {
+    "pack_bytes": 208210751.91354167,
+    "pack_ops": 2476.689126054446,
+    "unpack_bytes": 540777279.9135417,
+    "unpack_ops": 9562.689126054447,
+    "idle_bytes_per_s": 572347.7333333333,
+    "seconds": 74.10253190994263
+   },
+   "runs": [
+    {
+     "pack_bytes": 224080034.70638022,
+     "pack_ops": 4732.799334494273,
+     "unpack_bytes": 550584482.7063802,
+     "unpack_ops": 10953.799334494273,
+     "idle_bytes_per_s": 258730.66666666666,
+     "seconds": 74.65837287902832
+    },
+    {
+     "pack_bytes": 208210751.91354167,
+     "pack_ops": 2476.689126054446,
+     "unpack_bytes": 540777279.9135417,
+     "unpack_ops": 9562.689126054447,
+     "idle_bytes_per_s": 572347.7333333333,
+     "seconds": 74.10253190994263
+    },
+    {
+     "pack_bytes": 68874742.93095702,
+     "pack_ops": -851.264176297188,
+     "unpack_bytes": 415822326.930957,
+     "unpack_ops": 7342.735823702812,
+     "idle_bytes_per_s": 4324966.4,
+     "seconds": 74.06170511245728
+    }
+   ]
+  }
+ ]
+}

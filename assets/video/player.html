@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sandglass videos</title>
+<!-- Plays a video part live: player.html?part=1 or ?part=2. Click to pause.
+     render.mjs opens it with ?render and calls draw(t) for each frame. -->
+<style>
+  html, body { margin: 0; background: #111; overflow: hidden; }
+  svg { display: block; width: 100vw; height: 56.25vw; max-height: 100vh; max-width: 177.78vh; margin: auto; }
+</style>
+<svg id="v" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg>
+<script src="lib.js"></script>
+<script src="part1.js"></script>
+<script src="part2.js"></script>
+<script>
+  const query = new URLSearchParams(location.search);
+  const PART = PARTS[query.get('part') || '1'];
+  function draw(t) {
+    ids = 0;
+    document.getElementById('v').innerHTML = background() + PART.frame(t);
+  }
+  if (!query.has('render')) {
+    let start = performance.now(), paused = null;
+    addEventListener('click', () => {
+      if (paused === null) paused = performance.now();
+      else { start += performance.now() - paused; paused = null; }
+    });
+    (function loop() {
+      if (paused === null) draw(((performance.now() - start) / 1000) % PART.duration);
+      requestAnimationFrame(loop);
+    })();
+  }
+</script>

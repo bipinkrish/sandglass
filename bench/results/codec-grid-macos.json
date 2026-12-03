@@ -1,0 +1,573 @@
+{
+ "raw": 522367987,
+ "rows": [
+  {
+   "codec": "zlib",
+   "setting": 1,
+   "block_mib": 1,
+   "ratio": 0.473741234452792,
+   "comp_mibs": 227.86727381858873,
+   "decomp_mibs": 1366.286123946944
+  },
+  {
+   "codec": "zlib",
+   "setting": 6,
+   "block_mib": 1,
+   "ratio": 0.4443933123336672,
+   "comp_mibs": 68.84595630098444,
+   "decomp_mibs": 1491.637638299841
+  },
+  {
+   "codec": "zlib",
+   "setting": 9,
+   "block_mib": 1,
+   "ratio": 0.44316021800930155,
+   "comp_mibs": 22.312618637264393,
+   "decomp_mibs": 1499.1976231666742
+  },
+  {
+   "codec": "zstd",
+   "setting": 1,
+   "block_mib": 1,
+   "ratio": 0.4580996901710977,
+   "comp_mibs": 1032.1809501131468,
+   "decomp_mibs": 2267.131465867091
+  },
+  {
+   "codec": "zstd",
+   "setting": 3,
+   "block_mib": 1,
+   "ratio": 0.43461536818870944,
+   "comp_mibs": 747.2186545111315,
+   "decomp_mibs": 2080.5696548732726
+  },
+  {
+   "codec": "zstd",
+   "setting": 6,
+   "block_mib": 1,
+   "ratio": 0.4216885538202019,
+   "comp_mibs": 247.32324559982303,
+   "decomp_mibs": 2136.1376970014467
+  },
+  {
+   "codec": "zstd",
+   "setting": 9,
+   "block_mib": 1,
+   "ratio": 0.4191241413115157,
+   "comp_mibs": 176.0056594453399,
+   "decomp_mibs": 2185.7407430360468
+  },
+  {
+   "codec": "zstd",
+   "setting": 12,
+   "block_mib": 1,
+   "ratio": 0.41805291946422435,
+   "comp_mibs": 114.09676882782708,
+   "decomp_mibs": 2257.5720884318885
+  },
+  {
+   "codec": "zstd",
+   "setting": 15,
+   "block_mib": 1,
+   "ratio": 0.41690670450675993,
+   "comp_mibs": 42.544536114355715,
+   "decomp_mibs": 2256.76332173702
+  },
+  {
+   "codec": "zstd",
+   "setting": 17,
+   "block_mib": 1,
+   "ratio": 0.40720682601860897,
+   "comp_mibs": 20.945297129897167,
+   "decomp_mibs": 2009.5450180762373
+  },
+  {
+   "codec": "lzma",
+   "setting": 1,
+   "block_mib": 1,
+   "ratio": 0.3954271761297654,
+   "comp_mibs": 63.74046985274578,
+   "decomp_mibs": 190.1469183858856
+  },
+  {
+   "codec": "lzma",
+   "setting": 3,
+   "block_mib": 1,
+   "ratio": 0.39200957006578585,
+   "comp_mibs": 45.70997261552091,
+   "decomp_mibs": 194.88418286173936
+  },
+  {
+   "codec": "lzma",
+   "setting": 6,
+   "block_mib": 1,
+   "ratio": 0.3779460359618094,
+   "comp_mibs": 11.906605496182472,
+   "decomp_mibs": 193.73080405162023
+  },
+  {
+   "codec": "zlib",
+   "setting": 1,
+   "block_mib": 4,
+   "ratio": 0.4735588534448226,
+   "comp_mibs": 221.3128820212649,
+   "decomp_mibs": 1348.717825143234
+  },
+  {
+   "codec": "zlib",
+   "setting": 6,
+   "block_mib": 4,
+   "ratio": 0.44405620323743156,
+   "comp_mibs": 68.78302601647607,
+   "decomp_mibs": 1508.0074465368216
+  },
+  {
+   "codec": "zlib",
+   "setting": 9,
+   "block_mib": 4,
+   "ratio": 0.44279548470875185,
+   "comp_mibs": 22.258655528404958,
+   "decomp_mibs": 1517.9715883957933
+  },
+  {
+   "codec": "zstd",
+   "setting": 1,
+   "block_mib": 4,
+   "ratio": 0.4564775444403334,
+   "comp_mibs": 1053.0862290136279,
+   "decomp_mibs": 2223.509762346148
+  },
+  {
+   "codec": "zstd",
+   "setting": 3,
+   "block_mib": 4,
+   "ratio": 0.427983761569983,
+   "comp_mibs": 736.8297005920939,
+   "decomp_mibs": 2058.280712522393
+  },
+  {
+   "codec": "zstd",
+   "setting": 6,
+   "block_mib": 4,
+   "ratio": 0.41348835375702303,
+   "comp_mibs": 250.48621952926845,
+   "decomp_mibs": 2118.662361803884
+  },
+  {
+   "codec": "zstd",
+   "setting": 9,
+   "block_mib": 4,
+   "ratio": 0.40888703618049244,
+   "comp_mibs": 173.66884119906632,
+   "decomp_mibs": 2213.350061699418
+  },
+  {
+   "codec": "zstd",
+   "setting": 12,
+   "block_mib": 4,
+   "ratio": 0.4073369526758538,
+   "comp_mibs": 93.11418086837091,
+   "decomp_mibs": 2260.747214934921
+  },
+  {
+   "codec": "zstd",
+   "setting": 15,
+   "block_mib": 4,
+   "ratio": 0.4058849417967874,
+   "comp_mibs": 27.83367348552979,
+   "decomp_mibs": 2289.573543492389
+  },
+  {
+   "codec": "zstd",
+   "setting": 17,
+   "block_mib": 4,
+   "ratio": 0.3962683302795889,
+   "comp_mibs": 16.754863453466342,
+   "decomp_mibs": 2076.8927092903214
+  },
+  {
+   "codec": "lzma",
+   "setting": 1,
+   "block_mib": 4,
+   "ratio": 0.3904936846752058,
+   "comp_mibs": 62.53497449713419,
+   "decomp_mibs": 197.00275752261516
+  },
+  {
+   "codec": "lzma",
+   "setting": 3,
+   "block_mib": 4,
+   "ratio": 0.384852657519382,
+   "comp_mibs": 38.525260971281334,
+   "decomp_mibs": 207.7278185298161
+  },
+  {
+   "codec": "lzma",
+   "setting": 6,
+   "block_mib": 4,
+   "ratio": 0.3691689475603336,
+   "comp_mibs": 10.651650101702435,
+   "decomp_mibs": 209.6418285245218
+  },
+  {
+   "codec": "zlib",
+   "setting": 1,
+   "block_mib": 8,
+   "ratio": 0.4735241346250416,
+   "comp_mibs": 208.87425737191722,
+   "decomp_mibs": 1324.2749042406467
+  },
+  {
+   "codec": "zlib",
+   "setting": 6,
+   "block_mib": 8,
+   "ratio": 0.44400406374826334,
+   "comp_mibs": 66.5911698202208,
+   "decomp_mibs": 1474.1615270135408
+  },
+  {
+   "codec": "zlib",
+   "setting": 9,
+   "block_mib": 8,
+   "ratio": 0.4427458606876688,
+   "comp_mibs": 22.037817930556223,
+   "decomp_mibs": 1497.8809688769934
+  },
+  {
+   "codec": "zstd",
+   "setting": 1,
+   "block_mib": 8,
+   "ratio": 0.45611776550158306,
+   "comp_mibs": 1067.7550304880463,
+   "decomp_mibs": 2244.1473829612664
+  },
+  {
+   "codec": "zstd",
+   "setting": 3,
+   "block_mib": 8,
+   "ratio": 0.42673257463612524,
+   "comp_mibs": 734.7526878264018,
+   "decomp_mibs": 2046.6057832493525
+  },
+  {
+   "codec": "zstd",
+   "setting": 6,
+   "block_mib": 8,
+   "ratio": 0.41192680324033715,
+   "comp_mibs": 249.2014048395658,
+   "decomp_mibs": 2097.081368636679
+  },
+  {
+   "codec": "zstd",
+   "setting": 9,
+   "block_mib": 8,
+   "ratio": 0.40591522887485065,
+   "comp_mibs": 170.32703902719976,
+   "decomp_mibs": 2154.371293472695
+  },
+  {
+   "codec": "zstd",
+   "setting": 12,
+   "block_mib": 8,
+   "ratio": 0.4041504384915533,
+   "comp_mibs": 87.90583860240643,
+   "decomp_mibs": 2164.709132127024
+  },
+  {
+   "codec": "zstd",
+   "setting": 15,
+   "block_mib": 8,
+   "ratio": 0.40242961902640484,
+   "comp_mibs": 25.654197595967347,
+   "decomp_mibs": 2198.5174020568857
+  },
+  {
+   "codec": "zstd",
+   "setting": 17,
+   "block_mib": 8,
+   "ratio": 0.392534552466746,
+   "comp_mibs": 14.691272724196436,
+   "decomp_mibs": 2069.553080587468
+  },
+  {
+   "codec": "zstd",
+   "setting": 19,
+   "block_mib": 8,
+   "ratio": 0.3840290637871727,
+   "comp_mibs": 9.263872594446058,
+   "decomp_mibs": 1789.3592049819213
+  },
+  {
+   "codec": "lzma",
+   "setting": 1,
+   "block_mib": 8,
+   "ratio": 0.3897401392631666,
+   "comp_mibs": 57.825139246249165,
+   "decomp_mibs": 193.61397417888577
+  },
+  {
+   "codec": "lzma",
+   "setting": 3,
+   "block_mib": 8,
+   "ratio": 0.38274261244114105,
+   "comp_mibs": 33.574236718879874,
+   "decomp_mibs": 207.46980527690476
+  },
+  {
+   "codec": "lzma",
+   "setting": 6,
+   "block_mib": 8,
+   "ratio": 0.36606251676751395,
+   "comp_mibs": 9.202485259336411,
+   "decomp_mibs": 205.75114837819586
+  },
+  {
+   "codec": "lzma",
+   "setting": 9,
+   "block_mib": 8,
+   "ratio": 0.3660632825112233,
+   "comp_mibs": 9.504851452766367,
+   "decomp_mibs": 209.81179801131623
+  },
+  {
+   "codec": "zlib",
+   "setting": 1,
+   "block_mib": 16,
+   "ratio": 0.4735055653400904,
+   "comp_mibs": 211.45727852053895,
+   "decomp_mibs": 1325.002393353933
+  },
+  {
+   "codec": "zlib",
+   "setting": 6,
+   "block_mib": 16,
+   "ratio": 0.4439930389532083,
+   "comp_mibs": 66.79332531677032,
+   "decomp_mibs": 1476.7395806744373
+  },
+  {
+   "codec": "zlib",
+   "setting": 9,
+   "block_mib": 16,
+   "ratio": 0.44272954077486376,
+   "comp_mibs": 21.78317742189544,
+   "decomp_mibs": 1442.428641134305
+  },
+  {
+   "codec": "zstd",
+   "setting": 1,
+   "block_mib": 16,
+   "ratio": 0.4560829586212755,
+   "comp_mibs": 1070.484908840682,
+   "decomp_mibs": 2250.7890946745033
+  },
+  {
+   "codec": "zstd",
+   "setting": 3,
+   "block_mib": 16,
+   "ratio": 0.42627787793588506,
+   "comp_mibs": 734.768714878514,
+   "decomp_mibs": 2041.696530535586
+  },
+  {
+   "codec": "zstd",
+   "setting": 6,
+   "block_mib": 16,
+   "ratio": 0.41130266851517455,
+   "comp_mibs": 252.48685330300648,
+   "decomp_mibs": 2105.2442177297817
+  },
+  {
+   "codec": "zstd",
+   "setting": 9,
+   "block_mib": 16,
+   "ratio": 0.4030221629948391,
+   "comp_mibs": 175.42804259893032,
+   "decomp_mibs": 2189.2587402657846
+  },
+  {
+   "codec": "zstd",
+   "setting": 12,
+   "block_mib": 16,
+   "ratio": 0.40115015892043937,
+   "comp_mibs": 90.98728948479835,
+   "decomp_mibs": 2186.9117290175363
+  },
+  {
+   "codec": "zstd",
+   "setting": 15,
+   "block_mib": 16,
+   "ratio": 0.3993639698291848,
+   "comp_mibs": 23.781132148666156,
+   "decomp_mibs": 2194.8543348561257
+  },
+  {
+   "codec": "zstd",
+   "setting": 17,
+   "block_mib": 16,
+   "ratio": 0.3879332157466227,
+   "comp_mibs": 13.271171553911557,
+   "decomp_mibs": 2036.001859466609
+  },
+  {
+   "codec": "zstd",
+   "setting": 19,
+   "block_mib": 16,
+   "ratio": 0.379289135113098,
+   "comp_mibs": 8.356994331570336,
+   "decomp_mibs": 1821.201961564789
+  },
+  {
+   "codec": "lzma",
+   "setting": 1,
+   "block_mib": 16,
+   "ratio": 0.3897303071139388,
+   "comp_mibs": 56.877034356229046,
+   "decomp_mibs": 192.20186096158517
+  },
+  {
+   "codec": "lzma",
+   "setting": 3,
+   "block_mib": 16,
+   "ratio": 0.38052988113147906,
+   "comp_mibs": 29.969260138200774,
+   "decomp_mibs": 206.87074513212724
+  },
+  {
+   "codec": "lzma",
+   "setting": 6,
+   "block_mib": 16,
+   "ratio": 0.3618247073015981,
+   "comp_mibs": 8.448811820457816,
+   "decomp_mibs": 214.80224740664457
+  },
+  {
+   "codec": "lzma",
+   "setting": 9,
+   "block_mib": 16,
+   "ratio": 0.3612489752363021,
+   "comp_mibs": 8.554070317725577,
+   "decomp_mibs": 215.2448344063601
+  },
+  {
+   "codec": "zlib",
+   "setting": 1,
+   "block_mib": 32,
+   "ratio": 0.47349832906203726,
+   "comp_mibs": 204.85507388902343,
+   "decomp_mibs": 1278.5658237833234
+  },
+  {
+   "codec": "zlib",
+   "setting": 6,
+   "block_mib": 32,
+   "ratio": 0.44393403265732667,
+   "comp_mibs": 66.71369892501568,
+   "decomp_mibs": 1486.4653896665443
+  },
+  {
+   "codec": "zlib",
+   "setting": 9,
+   "block_mib": 32,
+   "ratio": 0.44268699414001417,
+   "comp_mibs": 21.658735811987782,
+   "decomp_mibs": 1462.1971761181358
+  },
+  {
+   "codec": "zstd",
+   "setting": 1,
+   "block_mib": 32,
+   "ratio": 0.45594877735108985,
+   "comp_mibs": 1076.356051912018,
+   "decomp_mibs": 2239.3560859151526
+  },
+  {
+   "codec": "zstd",
+   "setting": 3,
+   "block_mib": 32,
+   "ratio": 0.42572098125147934,
+   "comp_mibs": 737.5822191064115,
+   "decomp_mibs": 2041.7529972864688
+  },
+  {
+   "codec": "zstd",
+   "setting": 6,
+   "block_mib": 32,
+   "ratio": 0.4106415311396179,
+   "comp_mibs": 250.71790892801468,
+   "decomp_mibs": 2089.0312536985834
+  },
+  {
+   "codec": "zstd",
+   "setting": 9,
+   "block_mib": 32,
+   "ratio": 0.40172439012806505,
+   "comp_mibs": 172.93128067284334,
+   "decomp_mibs": 2082.8891429900077
+  },
+  {
+   "codec": "zstd",
+   "setting": 12,
+   "block_mib": 32,
+   "ratio": 0.3997999632393246,
+   "comp_mibs": 88.95458879727417,
+   "decomp_mibs": 2181.5722525396254
+  },
+  {
+   "codec": "zstd",
+   "setting": 15,
+   "block_mib": 32,
+   "ratio": 0.397954995660942,
+   "comp_mibs": 23.890058780850982,
+   "decomp_mibs": 2197.5415224812937
+  },
+  {
+   "codec": "zstd",
+   "setting": 17,
+   "block_mib": 32,
+   "ratio": 0.38635365110917486,
+   "comp_mibs": 14.014050055293701,
+   "decomp_mibs": 2104.733485089143
+  },
+  {
+   "codec": "zstd",
+   "setting": 19,
+   "block_mib": 32,
+   "ratio": 0.37778513789360524,
+   "comp_mibs": 8.825722794374197,
+   "decomp_mibs": 1825.550270120323
+  },
+  {
+   "codec": "lzma",
+   "setting": 1,
+   "block_mib": 32,
+   "ratio": 0.3892612431473524,
+   "comp_mibs": 57.43498663842426,
+   "decomp_mibs": 194.09000233276487
+  },
+  {
+   "codec": "lzma",
+   "setting": 3,
+   "block_mib": 32,
+   "ratio": 0.37950873126534074,
+   "comp_mibs": 31.551553461230093,
+   "decomp_mibs": 210.67312455872235
+  },
+  {
+   "codec": "lzma",
+   "setting": 6,
+   "block_mib": 32,
+   "ratio": 0.36055590826242573,
+   "comp_mibs": 8.574051684247296,
+   "decomp_mibs": 218.08378022472434
+  },
+  {
+   "codec": "lzma",
+   "setting": 9,
+   "block_mib": 32,
+   "ratio": 0.35909223510666627,
+   "comp_mibs": 8.231666318297139,
+   "decomp_mibs": 220.53887054032634
+  }
+ ]
+}

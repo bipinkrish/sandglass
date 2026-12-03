@@ -1,0 +1,17 @@
+zip -6                     pack   230.7 MiB    1156 ops | unpack   526.4 MiB   10588 ops | idle 0.36 MiB/s
+tar + zstd -3              pack   256.1 MiB   10639 ops | unpack   568.8 MiB   23580 ops | idle 0.26 MiB/s
+7z -mx5                    pack   189.9 MiB    1309 ops | unpack   524.7 MiB   10458 ops | idle 0.31 MiB/s
+sandglass -l 1             pack   335.1 MiB   20253 ops | unpack   629.3 MiB   30066 ops | idle 0.37 MiB/s
+sandglass -l 5             pack   224.3 MiB    4416 ops | unpack   541.5 MiB   13732 ops | idle 0.31 MiB/s
+sandglass -l 5 --no-sync   pack   202.7 MiB     396 ops | unpack   527.2 MiB   10566 ops | idle 0.30 MiB/s
+sandglass -l 8             pack   198.6 MiB    2476 ops | unpack   515.7 MiB    9562 ops | idle 0.55 MiB/s
+
+original folder: 498.2 MiB
+tool                           pack MiB   pack ops   unpack MiB unpack ops    total MiB
+zip -6                            230.7       1156        526.4      10588        757.1
+tar + zstd -3                     256.1      10639        568.8      23580        824.9
+7z -mx5                           189.9       1309        524.7      10458        714.6
+sandglass -l 1                    335.1      20253        629.3      30066        964.4
+sandglass -l 5                    224.3       4416        541.5      13732        765.9
+sandglass -l 5 --no-sync          202.7        396        527.2      10566        729.9
+sandglass -l 8                    198.6       2476        515.7       9562        714.3

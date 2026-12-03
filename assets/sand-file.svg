@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>.sand file</title>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9b8ff"/>
+      <stop offset="1" stop-color="#a58bf8"/>
+    </linearGradient>
+    <path id="top" d="M86.7 81.9Q76 70 92 70L164 70Q180 70 169.3 81.9L132 123.5Q128 128 124 123.5Z"/>
+    <path id="bot" d="M86.7 174.1Q76 186 92 186L164 186Q180 186 169.3 174.1L132 132.5Q128 128 124 132.5Z"/>
+    <clipPath id="in-top"><use href="#top"/></clipPath>
+    <clipPath id="in-bot"><use href="#bot"/></clipPath>
+  </defs>
+  <path d="M56 12H164L214 62V228A16 16 0 0 1 198 244H56A16 16 0 0 1 40 228V28A16 16 0 0 1 56 12Z" fill="url(#page)"/>
+  <path d="M164 12V46A16 16 0 0 0 180 62H214Z" fill="#e6ddff"/>
+  <g transform="translate(127 122) rotate(-8) scale(0.62) translate(-128 -128)">
+  <g fill="#fff">
+    <use href="#top" fill-opacity="0.4"/>
+    <use href="#bot" fill-opacity="0.4"/>
+    <rect clip-path="url(#in-top)" x="60" y="100" width="136" height="40"/>
+    <path clip-path="url(#in-bot)" d="M40 200L128 146L216 200Z"/>
+    <rect x="125" y="124" width="6" height="26" rx="3"/>
+    <rect x="64" y="40" width="128" height="24" rx="12"/>
+    <rect x="64" y="192" width="128" height="24" rx="12"/>
+  </g>
+  </g>
+  <text x="127" y="221" text-anchor="middle" fill="#fff"
+        font-family="SF Pro Rounded, ui-rounded, Nunito, Segoe UI, Helvetica Neue, Arial, sans-serif"
+        font-size="24" font-weight="700" letter-spacing="1">.sand</text>
+</svg>

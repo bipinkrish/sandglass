@@ -1,0 +1,122 @@
+{
+ "original": 522368978,
+ "rows": [
+  {
+   "tool": "zip -6 (Deflate)",
+   "archive": 239555320,
+   "pack_s": 10.045958280563354,
+   "unpack_s": 3.1176867485046387,
+   "extra": 239555320,
+   "threads": 1,
+   "identical": false
+  },
+  {
+   "tool": "tar + gzip -6 (Deflate)",
+   "archive": 234339290,
+   "pack_s": 10.797295093536377,
+   "unpack_s": 2.8901472091674805,
+   "extra": 234339290,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "tar + xz -6 (LZMA2)",
+   "archive": 189721996,
+   "pack_s": 82.16025304794312,
+   "unpack_s": 5.062934875488281,
+   "extra": 189721996,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "tar + zstd -3",
+   "archive": 224932260,
+   "pack_s": 3.9189319610595703,
+   "unpack_s": 2.8356330394744873,
+   "extra": 224932260,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "tar + zstd -19",
+   "archive": 198943483,
+   "pack_s": 77.16793584823608,
+   "unpack_s": 2.9626071453094482,
+   "extra": 198943483,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "7z -mx5, 1 thread",
+   "archive": 189313926,
+   "pack_s": 81.52711892127991,
+   "unpack_s": 2.6209959983825684,
+   "extra": 189313926,
+   "threads": 1,
+   "identical": false
+  },
+  {
+   "tool": "7z -mx7, 1 thread",
+   "archive": 183505156,
+   "pack_s": 104.77845931053162,
+   "unpack_s": 2.468752861022949,
+   "extra": 183505156,
+   "threads": 1,
+   "identical": false
+  },
+  {
+   "tool": "7z -mx5, all threads",
+   "archive": 189630068,
+   "pack_s": 19.353868007659912,
+   "unpack_s": 1.736112117767334,
+   "extra": 189630068,
+   "threads": 10,
+   "identical": false
+  },
+  {
+   "tool": "sandglass -l 1 (zstd)",
+   "archive": 239454142,
+   "pack_s": 5.043864011764526,
+   "unpack_s": 3.8837599754333496,
+   "extra": 1048576,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 3 (zstd)",
+   "archive": 216104638,
+   "pack_s": 4.38278603553772,
+   "unpack_s": 1.8660237789154053,
+   "extra": 4194304,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 5 (zstd)",
+   "archive": 211218680,
+   "pack_s": 7.5685248374938965,
+   "unpack_s": 1.5327837467193604,
+   "extra": 8388608,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 6 (LZMA2)",
+   "archive": 203681619,
+   "pack_s": 12.915016174316406,
+   "unpack_s": 3.7344000339508057,
+   "extra": 16777216,
+   "threads": 1,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 8 (LZMA2)",
+   "archive": 188438870,
+   "pack_s": 64.11190676689148,
+   "unpack_s": 3.3279809951782227,
+   "extra": 33554432,
+   "threads": 1,
+   "identical": true
+  }
+ ]
+}

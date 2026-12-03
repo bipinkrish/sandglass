@@ -1,0 +1,41 @@
+# Build output (make clean)
+/sandglass
+/sandglass-test
+/sandglass-asan
+/tests/run
+/tests/run-asan
+*.exe
+*.o
+*.a
+*.dSYM/
+build.log
+/Sandglass.app/
+/sandglass-res.o
+/src/icon_svg.h
+
+# Compression libraries downloaded and built by deps.mk (make distclean)
+/deps/
+
+# Release archives (make dist): publish them as release downloads,
+# not in the repository
+/dist/
+
+# Explainer videos and their posters (node assets/video/render.mjs): they are
+# uploaded to GitHub as README attachments, not kept in the repository
+/assets/video/*.mp4
+/assets/video/*.png
+
+# Bench scripts: Python cache, and the files bigtest.py writes where it
+# runs (the kept results are in bench/results/)
+__pycache__/
+*.pyc
+/bench/bigtest-*.log
+/bench/bigtest-*.json
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

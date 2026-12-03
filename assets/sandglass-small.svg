@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>sandglass, for 16 and 32 px</title>
+  <!-- The logo with a thicker stream and stronger glass, for 16 and 32 px. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9b8ff"/>
+      <stop offset="1" stop-color="#a58bf8"/>
+    </linearGradient>
+    <path id="top" d="M86.7 81.9Q76 70 92 70L164 70Q180 70 169.3 81.9L132 123.5Q128 128 124 123.5Z"/>
+    <path id="bot" d="M86.7 174.1Q76 186 92 186L164 186Q180 186 169.3 174.1L132 132.5Q128 128 124 132.5Z"/>
+    <clipPath id="in-top"><use href="#top"/></clipPath>
+    <clipPath id="in-bot"><use href="#bot"/></clipPath>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#tile)"/>
+  <g transform="rotate(-8 128 128)">
+  <g fill="#fff">
+    <use href="#top" fill-opacity="0.5"/>
+    <use href="#bot" fill-opacity="0.5"/>
+    <rect clip-path="url(#in-top)" x="60" y="100" width="136" height="40"/>
+    <path clip-path="url(#in-bot)" d="M40 200L128 146L216 200Z"/>
+    <rect x="126" y="124" width="4" height="26" rx="2"/>
+    <rect x="64" y="40" width="128" height="24" rx="12"/>
+    <rect x="64" y="192" width="128" height="24" rx="12"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+[single     0.0s] taking checksums of the original
+[single     6.9s] original: 1 items, 5093.6 MiB; disk free 40.0 MiB
+[single    66.9s] KILLED -9 after 60s; archive is 990.8 MiB, disk free 302.7 MiB
+[single   266.9s] KILLED -9 after 200s; archive is 1304.6 MiB, disk free 868.9 MiB
+[single   666.9s] KILLED -9 after 400s; archive is 1903.6 MiB, disk free 2054.0 MiB
+[single   891.2s] exit 0: 
+[single   891.2s] packed: archive 2247.0 MiB; peak disk above original +8.02 MiB; least free 32.0 MiB
+[single   906.2s] KILLED -9 after 15s; archive is 1892.0 MiB, disk free 2017.6 MiB
+[single   951.3s] finished before the planned kill (exit 0) 
+[single   951.4s] unpacked; peak disk above original +8.02 MiB; least free 32.0 MiB
+[single   951.4s] taking checksums of the result
+[single   957.9s] RESULT: IDENTICAL
+[single   957.9s] done

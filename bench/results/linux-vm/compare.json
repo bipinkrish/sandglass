@@ -1,0 +1,58 @@
+{
+ "original": 524075622,
+ "rows": [
+  {
+   "tool": "zip -6 (Deflate)",
+   "archive": 296433686,
+   "pack_s": 16.31194758415222,
+   "unpack_s": 4.681956768035889,
+   "extra": 296433686
+  },
+  {
+   "tool": "tar + gzip -6 (Deflate)",
+   "archive": 290330334,
+   "pack_s": 17.044626235961914,
+   "unpack_s": 6.45259952545166,
+   "extra": 290330334
+  },
+  {
+   "tool": "tar + xz, 16 MiB dict (LZMA2, as 7z)",
+   "archive": 246231240,
+   "pack_s": 248.64696216583252,
+   "unpack_s": 11.038419961929321,
+   "extra": 246231240
+  },
+  {
+   "tool": "sandglass -l 1 (Deflate)",
+   "archive": 300906447,
+   "pack_s": 7.3448567390441895,
+   "unpack_s": 3.325164794921875,
+   "extra": 1048576,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 3 (Deflate)",
+   "archive": 288376973,
+   "pack_s": 19.520648956298828,
+   "unpack_s": 4.8129801750183105,
+   "extra": 4194304,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 5 (LZMA2)",
+   "archive": 257360745,
+   "pack_s": 77.9352297782898,
+   "unpack_s": 6.895962238311768,
+   "extra": 8388608,
+   "identical": true
+  },
+  {
+   "tool": "sandglass -l 6 (LZMA2)",
+   "archive": 247449988,
+   "pack_s": 151.63031482696533,
+   "unpack_s": 8.803925275802612,
+   "extra": 16777216,
+   "identical": true
+  }
+ ]
+}

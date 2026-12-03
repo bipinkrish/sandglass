@@ -1,0 +1,18 @@
+{
+ "name": "single",
+ "level": 5,
+ "items": 1,
+ "bytes": 5340977746,
+ "free_before_MiB": 39.99609375,
+ "pack_kills": 3,
+ "pack_seconds": 884.259325504303,
+ "pack_peak_over_original_MiB": 8.015625,
+ "pack_min_free_MiB": 31.98046875,
+ "archive_bytes": 2356142616,
+ "unpack_kills": 1,
+ "unpack_seconds": 60.13255000114441,
+ "unpack_peak_over_original_MiB": 8.015625,
+ "unpack_min_free_MiB": 31.98046875,
+ "used_after_minus_before_MiB": 0.0,
+ "differences": 0
+}
