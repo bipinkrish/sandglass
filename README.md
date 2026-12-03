@@ -76,7 +76,7 @@ run the opposite one.
 ## Get it
 
 One static binary, nothing to install: macOS 11+, Linux (any distribution,
-x86_64 or arm64), Windows 10+, from the Releases page. Or build it: `make`,
+x86_64 or arm64), Windows 10+, from [Releases](https://github.com/bipinkrish/sandglass/releases/latest). Or build it: `make`,
 then `make test` ([docs/building.md](docs/building.md)).
 
 On macOS there is also **Sandglass.app**, with the same tool inside: open a
