@@ -127,12 +127,15 @@ test-asan: sandglass-asan tests/run-asan
 
 # release archive for this target: dist/sandglass-VERSION-OS-CPU.tar.gz
 VERSION = $(shell grep SG_VERSION src/sg.h | head -1 | cut -d'"' -f2)
+DOCS = README.md LICENSE THIRD-PARTY-LICENSES   # in every release archive
 CPU = $(firstword $(subst -, ,$(TRIPLE)))
 dist: sandglass$(EXE) $(if $(filter macos,$(OS)),Sandglass.app)
 	mkdir -p dist
-	tar -czf dist/sandglass-$(VERSION)-$(OS)-$(CPU).tar.gz sandglass$(EXE) README.md
+	tar -czf dist/sandglass-$(VERSION)-$(OS)-$(CPU).tar.gz sandglass$(EXE) $(DOCS)
 ifeq ($(OS),macos)
-	ditto -c -k --norsrc --noextattr --keepParent Sandglass.app dist/Sandglass-$(VERSION)-macos-$(CPU).zip
+	rm -rf dist/app && mkdir dist/app && cp -R Sandglass.app $(DOCS) dist/app/
+	ditto -c -k --norsrc --noextattr dist/app dist/Sandglass-$(VERSION)-macos-$(CPU).zip
+	rm -rf dist/app
 endif
 
 clean:

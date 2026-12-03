@@ -21,4 +21,4 @@ ls -l sandglass.exe | awk '{print "binary:", $5, "bytes"}'
 $X-objdump -p sandglass.exe | grep "DLL Name" || true
 $X-objdump -h sandglass.exe | grep -q '\.rsrc' && echo "icons: built in (.rsrc)"
 V=$(grep SG_VERSION src/sg.h | head -1 | cut -d'"' -f2)
-mkdir -p /out && zip -qj /out/sandglass-$V-windows-x86_64.zip sandglass.exe README.md
+mkdir -p /out && zip -qj /out/sandglass-$V-windows-x86_64.zip sandglass.exe README.md LICENSE THIRD-PARTY-LICENSES
